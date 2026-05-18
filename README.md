@@ -3,7 +3,7 @@
 This project is a direct translation of the original Verlet Rope logic from C# to GDScript.
 
 ![Verlet Rope Demo](./misc/verlet_rope_4_gd.gif)
-
+![RigidbodyVerlet Rope Demo](./misc/IMG_5507.gif)
 ## 👏 Credits
 
 All credits and regards should go to the original project:
@@ -13,6 +13,7 @@ https://github.com/Tshmofen/verlet-rope-4
 
 - 🧵 Direct translation of the original C# implementation to GDScript
 - 🔗 Special feature: Ability to attach objects to the end of the rope with position and rotation support
+- 🧱 Optional ***EXPERIMENTAL***`VerletRopeRigidbody` node variant for stronger dynamic rigidbody interaction out of the box 
 
 > 🚨 **Note:** The object attachment feature supports both position and rotation control. You can toggle whether attached objects should follow the rope's orientation using the `rotate_attached_object` property. These features are being developed based on the needs of specific projects, so they may or may not be useful for your particular use case. Regardless, the core functionality of the original project has been successfully ported to GDScript.
 >
